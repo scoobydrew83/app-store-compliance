@@ -31,6 +31,8 @@ The compliance reference lives in the `app-store-compliance` repo. The key files
 - `docs/PLATFORM-MECHANICS-2026.md` the platform-mechanics and newer-policy hard rules with dated sources. macOS notarization, Guideline 4.2 and 4.3 with the June 2026 saturation tightening, reader apps, France ANSSI encryption, visionOS and watchOS and tvOS specifics, Android developer verification, Foreground Service types, Play Integrity, Play Billing v8, target API, Health Connect, and the cross-cutting CSAM, UGC, accessibility, sanctions, and PCI items. Load it for any app whose type touches these.
 - `references/` the structured, AI loadable tree. Load `references/guidelines/by-app-type/<type>.md` for the app at hand and the relevant `references/rules/<category>.md` files for full context before judging.
 - `templates/REVIEW-NOTES-TEMPLATE.md` the review notes template to hand the user for a new submission.
+- `templates/AGE-RATING-ANSWERS.md` the Apple age rating questionnaire, one row per item with an answer and the evidence.
+- `templates/ACCESSIBILITY-LABELS.md` the Apple Accessibility Nutrition Labels, one row per feature with a claim and the evidence. Background in `docs/ACCESSIBILITY.md`.
 - `app-store-compliance-guard.sh` the automated scanner. The install puts it in your tool's hooks folder, listed in Step 2.
 
 For the strongest audit, also run the metadata layer. A large share of rejections live in the listing text, not the source.
@@ -99,7 +101,8 @@ Some rejection causes are not visible in code. Walk these by hand against the pr
 - Do the screenshots show the app in use, not a splash or login screen.
 - Does the listing claim only what the app actually does.
 - For a new Google personal account, is the closed test of 12 testers over 14 days complete.
-- Are the 2026 Apple age rating questions answered.
+- Are the 2026 Apple age rating questions answered. Fill `templates/AGE-RATING-ANSWERS.md` from the code and the listing, every item with a reason, and hand it to the user.
+- Are the Accessibility Nutrition Labels answered. Fill `templates/ACCESSIBILITY-LABELS.md` per device from `scripts/accessibility-audit.py` and the code, and answer No for anything not tested across all common tasks.
 - For any app reaching EU, US, or other-global users, is the legal layer satisfied. the EU AI Act AI-disclosure and the European Accessibility Act, US COPPA and the state age-assurance laws, the DSA trader status, and the per-region 18-plus age gating. Store review does not check these. See `docs/EU-REGULATORY-2026.md` and `docs/GLOBAL-REGULATORY-2026.md`.
 - Are the platform-mechanics gates satisfied for the app's type. macOS notarization, Guideline 4.2 and 4.3, reader-app rules, Android developer verification, Foreground Service types, Play Integrity, Play Billing v8, target API, Health Connect, and the cross-cutting CSAM, UGC, accessibility, deletion-URL, sanctions, and PCI items. See `docs/PLATFORM-MECHANICS-2026.md`.
 

@@ -29,6 +29,8 @@ Set `ROOT` to the plugin root, the folder two levels above this SKILL.md, which 
 - `docs/CROSS-PLATFORM-FRAMEWORKS.md` Flutter, React Native, Expo, Ionic and Capacitor specifics.
 - What a code scan can and cannot prove is explained at https://github.com/mjmirza/app-store-compliance/blob/main/docs/WHAT-THE-SCAN-PROVES.md.
 - `templates/REVIEW-NOTES-TEMPLATE.md` the review notes template for a new submission.
+- `templates/AGE-RATING-ANSWERS.md` the Apple age rating questionnaire, one row per item with an answer and the evidence.
+- `templates/ACCESSIBILITY-LABELS.md` the Apple Accessibility Nutrition Labels, one row per feature with a claim and the evidence.
 - `templates/app-review-readiness.json` the record of the manual checks.
 
 ## How to run it
@@ -64,7 +66,8 @@ Walk `docs/PRE-SUBMISSION-CHECKLIST.md` and `docs/RELEASE-REVIEW-GUIDE.md` with 
 - The Apple privacy nutrition labels and privacy manifest, and the Google Data Safety form, match the real runtime behavior, including every third party SDK.
 - Screenshots show the app in use, not a splash or login screen, and the listing claims only what the app does.
 - For a new Google personal account, the closed test of 12 testers over 14 days is complete.
-- The Apple age rating questions are answered.
+- The Apple age rating questions are answered. Fill `templates/AGE-RATING-ANSWERS.md` from the code and the listing, every item with a reason.
+- The Accessibility Nutrition Labels are answered. Fill `templates/ACCESSIBILITY-LABELS.md` per device, and answer No for anything not tested across all common tasks.
 - For any app reaching EU, US, or other regional users, the legal layer in `docs/EU-REGULATORY-2026.md` and `docs/GLOBAL-REGULATORY-2026.md` is met. Store review does not check it.
 - The platform mechanics in `docs/PLATFORM-MECHANICS-2026.md` that match the app type are met.
 

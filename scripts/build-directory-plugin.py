@@ -149,6 +149,8 @@ def bundle_map():
         "assets/plugin-logo.png": ".claude-plugin/icon.png",
         "templates/REVIEW-NOTES-TEMPLATE.md": "templates/REVIEW-NOTES-TEMPLATE.md",
         "templates/app-review-readiness.json": "templates/app-review-readiness.json",
+        "templates/AGE-RATING-ANSWERS.md": "templates/AGE-RATING-ANSWERS.md",
+        "templates/ACCESSIBILITY-LABELS.md": "templates/ACCESSIBILITY-LABELS.md",
         SOURCE + "/README.md": "README.md",
         SOURCE
         + "/skills/app-store-compliance/SKILL.md": "skills/app-store-compliance/SKILL.md",
